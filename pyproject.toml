@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pgn2video"
+version = "0.2.0"
+requires-python = ">=3.9"
+dependencies = ["pymupdf>=1.24.14", "chess>=1.10", "pillow>=10.1", "imageio-ffmpeg>=0.5"]
+
+[project.scripts]
+pgn2video = "pgn2video:main"
+
+[tool.setuptools]
+py-modules = ["pgn2video"]
+
+packages = ["pgn_audio"]
+
+[tool.setuptools.package-data]
+pgn_audio = ["*.wav"]
